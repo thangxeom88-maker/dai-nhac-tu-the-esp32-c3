@@ -7,6 +7,16 @@
 > [!WARNING]
 > Đây là nguyên mẫu kỹ thuật. Một cảm biến giữa ngực chỉ đo được hướng của thân trên, không đo riêng đầu hoặc cổ. Không dùng để chẩn đoán, điều trị, phát hiện té ngã hay thay người giám sát. Chưa xác nhận độ an toàn khi đeo trên người.
 
+## Hình ảnh thực tế
+
+| Cận cảnh bo mạch · 53° | Bo mạch cấp nguồn qua USB · 64° |
+| :---: | :---: |
+| ![Bo mạch ESP32-C3 với màn hình OLED hiển thị 53° và trạng thái Sẵn sàng](images/mach-53.jpg) | ![Bo mạch nối USB trên bàn thử, OLED hiển thị 64° và trạng thái Sẵn sàng](images/mach-64.jpg) |
+
+Ở ảnh bên trái, ESP32-C3 nằm ngay dưới đầu cáp USB. Từ trái sang phải ở hàng dưới là module rung, cảm biến MPU6050 và còi.
+
+**53° và 64°** là số đọc khi cầm bo mạch trên tay để thử cảm biến. OLED hiện **Sẵn sàng** khi máy chưa bắt đầu theo dõi. Xem [cách thử rung và còi](#thu).
+
 ## Nguyên lý
 
 ```mermaid
