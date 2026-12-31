@@ -1,0 +1,8 @@
+wifi_local.h
+*.csv
+*.bin
+*.elf
+*.map
+build*/
+.vscode/
+.DS_Store
